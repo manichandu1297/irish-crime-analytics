@@ -1,0 +1,6 @@
+scenario,spearman_vs_base,top20_overlap_with_base,max_rank_move_vs_base
+base_35_25_20_20,1.0,20,0
+equal_25_each,0.9857,15,152
+volume_heavy_50_20_15_15,0.9818,16,203
+growth_heavy_25_35_25_15,0.9563,14,282
+no_diversity_40_35_25_0,0.832,17,467

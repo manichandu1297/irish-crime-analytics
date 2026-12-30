@@ -1,0 +1,7 @@
+# Large structured dataset — regenerate from CSO PxStat CJA07 (see data/README.md)
+data/ireland_crime_structured_dataset.csv
+# Local / generated
+.ipynb_checkpoints/
+__pycache__/
+*.pkl
+.env

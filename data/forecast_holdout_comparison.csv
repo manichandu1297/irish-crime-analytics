@@ -1,0 +1,6 @@
+model,mae,mape_pct
+arima_1_1_0,4874.23,1.7
+arima_2_1_2,8187.28,2.84
+ets_holt_damped,9880.83,3.47
+naive_last_value,3679.5,1.28
+prophet_multistep,20210.0,7.1
